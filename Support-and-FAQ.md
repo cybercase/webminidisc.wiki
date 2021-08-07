@@ -10,6 +10,15 @@ Web MiniDisc is a full featured PWA (Progressive Web Application). This means th
 - Android: https://support.google.com/chrome/answer/9658361?co=GENIE.Platform%3DAndroid
 - Edge: https://docs.microsoft.com/en-us/microsoft-edge/progressive-web-apps-chromium/#pwas-on-microsoft-edge-chromium
 
+## Donations
+If you're thinking about donating to the project, thanks, I sincerely appreciate it.
+
+However, I'm working on this project just to have fun, in my spare time, without serious commitment... and I would like to keep it this way.
+I've received a lot the appreciation from the MiniDisc community and that's more than enough reward for the work; so don't worry about donating.
+
+If you still really want to donate, you could make a donation to a charity of your choice and let me know about that; that would be a great way of giving back.
+Alternatively, if you happen to have a spare MiniDisc laying around, you could get in touch with me and I'll send you the address for mailing it via the postal service. I'll keep it as a souvenir from the amazing MiniDisc community.
+
 ## Does it support Hi-MD Mode?
 No, Web MiniDisc supports only Standard Mode. However, you can still use Web MiniDisc with Hi-MD units; just make sure to set **Standard Mode** in your unit's menu.
 
